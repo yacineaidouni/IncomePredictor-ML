@@ -140,4 +140,4 @@ Une bonne accuracy ne garantit pas à elle seule un modèle équitable ou fiable
 
 **Développé dans le cadre d'un projet de Machine Learning.**
 
-GitHub: [@mounder10-Se](https://github.com/mounder10-Se)
+GitHub:  @yacineaidouni
